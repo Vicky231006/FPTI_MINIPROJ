@@ -368,6 +368,7 @@ docker-compose up
 - Run `python backend/seed/seed_db.py` to create schema and seed data
 
 ### Frontend won't connect to backend API
+- Command to run the backend `python -c "from backend.save_more.main import app; app.run(debug=True, port=8000)"`
 - Ensure backend is running on `http://127.0.0.1:8000`
 - Check `frontend/vite.config.ts` proxy setting targets port 8000
 
