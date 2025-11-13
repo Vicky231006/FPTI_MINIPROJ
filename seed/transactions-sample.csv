@@ -1,0 +1,11 @@
+date,amount,description,merchant,raw
+2025-06-01,-320.5,BigMart #123,BigMart,BigMart #123 06/01
+2025-06-05,-1500,Monthly Rent,Landlord,RENT 06/05
+2025-06-10,20000,Salary Jun 2025,ACME Corp,ACME PAYROLL
+2025-07-04,-450,Street Food,ChaatCorner,CHAAT 07/04
+2025-08-12,-800,Groceries,BigMart,BigMart #456 08/12
+2025-09-01,-1500,Monthly Rent,Landlord,RENT 09/01
+2025-09-15,-300,Transport,CityBus,Bus #23
+2025-10-05,-1200,Utilities,CityElectric,Electric Sep
+2025-10-20,-700,Groceries,BigMart,BigMart #789
+2025-10-25,-400,Entertainment,Streaming,Netflix

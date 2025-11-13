@@ -1,0 +1,16 @@
+{
+  "name": "savemore",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SaveMore — AI-assisted budgeting app",
+  "scripts": {
+    "dev": "npm run dev:backend & npm run dev:frontend",
+    "dev:backend": "cd backend && source ../.venv/Scripts/activate && FLASK_APP=save_more.main FLASK_ENV=development python -m flask run --port 8000",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "preview": "cd frontend && npm run preview",
+    "test": "cd backend && python -m pytest tests/ && cd ../frontend && npm test",
+    "seed": "cd backend && source ../.venv/Scripts/activate && python seed/seed_db.py"
+  },
+  "keywords": ["budget", "finance", "monochrome"]
+}
