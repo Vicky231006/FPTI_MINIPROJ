@@ -402,5 +402,4 @@ No external paid services or APIs are used.
 
 ---
 
-**Questions?** Check the Copilot configuration prompt in the root directory for full technical specs.
 
